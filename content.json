@@ -1,0 +1,79 @@
+{
+  "site": "THE BRIEF",
+  "exportedAt": "2026-12-13T09:55:19.095Z",
+  "items": [
+    {
+      "id": "s1",
+      "type": "news",
+      "featured": true,
+      "category": "World",
+      "author": "Maya Sharma",
+      "title": "Global leaders reach historic climate agreement after marathon talks",
+      "summary": "Delegates from more than 120 nations agreed on new emissions targets and a landmark fund for developing countries.",
+      "date": "2026-12-13T08:30:00",
+      "body": "Delegates from more than 120 countries reached a historic agreement early on Sunday after eighteen hours of closed-door negotiations, setting binding emissions targets for the next decade and creating a fund to help developing nations adapt to a warming planet.\n\nThe deal was described by organisers as the most significant step forward in a decade. Wealthy nations agreed to contribute to the adaptation fund, while developing countries accepted new reporting standards designed to make progress easier to track.\n\nObservers cautioned that the real test will be implementation. Several delegates said the mood in the final hours was tense but hopeful, with a shared understanding that the window for meaningful action is closing."
+    },
+    {
+      "id": "s2",
+      "type": "article",
+      "category": "Tech",
+      "author": "Rohan Mehta",
+      "title": "The quiet rise of AI that can see, hear and understand",
+      "summary": "New multimodal models process images, sound and text together — and they are changing how software is built.",
+      "date": "2026-12-12T14:10:00",
+      "body": "For years, artificial intelligence systems specialised in one thing: text, or images, or speech. That separation is disappearing. A new generation of models can look at a photo, listen to a recording and read a document at the same time.\n\nThe practical effect is a different kind of interface. Instead of typing exact commands, people can point a camera at a broken appliance and ask what is wrong, or describe a scene out loud and get a written summary back.\n\nResearchers warn that the technology still makes confident mistakes and that questions about privacy, consent and accountability remain open. But the direction of travel is clear: software is learning to perceive the world the way people do."
+    },
+    {
+      "id": "s3",
+      "type": "video",
+      "category": "Culture",
+      "author": "The Brief Studio",
+      "title": "Me at the zoo — the first video ever uploaded to YouTube",
+      "summary": "A nineteen-second clip from 2005 that quietly started an entirely new kind of media.",
+      "date": "2026-12-11T10:00:00",
+      "video": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "body": "Sometimes the most important moment in a medium is also the most ordinary. This short clip, filmed at a zoo, was the first video ever published on YouTube.\n\nIt is worth watching not for what happens, but for what it represents: the moment publishing video stopped being a privilege and became something anyone could do."
+    },
+    {
+      "id": "s4",
+      "type": "news",
+      "category": "Science",
+      "author": "Priya Nair",
+      "title": "Astronomers detect a distant world where it rains molten glass",
+      "summary": "A strange exoplanet has clouds of vaporised rock and winds faster than anything recorded on Earth.",
+      "date": "2026-12-10T09:20:00",
+      "body": "Astronomers studying a distant exoplanet have found evidence of an extreme atmosphere where tiny glass particles form clouds and fall as rain.\n\nThe planet orbits close to its star, heating one side to temperatures hot enough to vaporise rock. Powerful winds then carry the material to the cooler night side, where it condenses and falls.\n\nWhile it sounds like science fiction, the discovery helps researchers understand how wildly different planetary atmospheres can be — and how much there is still to learn."
+    },
+    {
+      "id": "s5",
+      "type": "article",
+      "category": "Culture",
+      "author": "Ananya Rao",
+      "title": "Why slow living is suddenly everywhere",
+      "summary": "From digital detoxes to unhurried mornings, a new generation is rediscovering the art of doing less.",
+      "date": "2026-12-09T17:45:00",
+      "body": "The idea of slow living is having a moment. It is less about escaping the modern world and more about choosing how to live inside it.\n\nResearchers say the trend reflects growing fatigue with constant notifications and the pressure to always be productive. Small habits — a walk without a phone, a meal without a screen — are being embraced as quiet acts of resistance.\n\nBrands have noticed, though critics warn that slowing down can quickly become just another thing to buy. The most convincing versions of the movement, they say, cost nothing at all."
+    },
+    {
+      "id": "s6",
+      "type": "news",
+      "category": "Sports",
+      "author": "Kabir Singh",
+      "title": "Underdogs complete a stunning comeback in a final for the ages",
+      "summary": "A late surge turned a one-sided match into one of the most dramatic finishes the tournament has seen.",
+      "date": "2026-12-08T21:05:00",
+      "body": "The favourites led for most of the match, but the underdogs refused to give up. A late surge turned the game on its head and sent the crowd into disbelief.\n\nPlayers and coaches described the win as the result of months of quiet work and belief. Fans who travelled to support the team said the atmosphere was unforgettable.\n\nIt was the kind of final that will be replayed and remembered for years to come."
+    },
+    {
+      "id": "s7",
+      "type": "video",
+      "category": "Science",
+      "author": "The Brief Studio",
+      "title": "Costa Rica in 4K — a reminder of what we are protecting",
+      "summary": "A short, quiet film about forests, coastlines and the case for conservation.",
+      "date": "2026-12-07T12:00:00",
+      "video": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+      "body": "A visual break from the news cycle. This short film travels through the forests and coastlines of Costa Rica, one of the most biodiverse countries on the planet.\n\nIt is a reminder that climate coverage is not only about targets and negotiations — it is also about places worth keeping."
+    }
+  ]
+}
